@@ -1,0 +1,26 @@
+.env
+.env.*
+!.env.example
+
+# generated output
+out.png
+out.jpg
+out.webp
+out/
+*.tmp
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# node
+node_modules/
+package-lock.json
+
+# editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
